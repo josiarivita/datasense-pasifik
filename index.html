@@ -25,6 +25,11 @@
  "@id": "https://www.datasensepasifik.com/#business",
  "name": "DataSense Pasifik Advisory",
  "legalName": "DATASENSE PASIFIK ADVISORY",
+ "identifier": {
+  "@type": "PropertyValue",
+  "propertyID": "PNG Investment Promotion Authority business name registration",
+  "value": "6-149354093"
+ },
  "url": "https://www.datasensepasifik.com/",
  "logo": "https://www.datasensepasifik.com/assets/logo.png",
  "image": "https://www.datasensepasifik.com/assets/og-image.png",
@@ -150,11 +155,13 @@
     <nav aria-label="Main">
       <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
       <ul id="menu">
-        <li><a href="#about">About</a></li>
+        <li><a href="#insight">Excel to Insight</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#approach">How we work</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#commitments">Our commitments</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li class="nav-book"><a data-book href="#contact">Book a call</a></li>
       </ul>
     </nav>
   </div>
@@ -168,8 +175,14 @@
         <div class="eyebrow">Empowering Pacific futures through data.</div>
         <h1>Data analytics, governance and advisory services in Papua New Guinea</h1>
         <p class="lead">DataSense Pasifik Advisory helps government, business, development partners and communities turn information into sound decisions. We handle data securely, ethically and with respect for Pacific cultures.</p>
+        <a class="hero-feature" href="#insight">
+          <span class="hf-badge">Flagship package</span>
+          <span class="hf-title">Excel to Insight</span>
+          <span class="hf-text">Turn the spreadsheets you already have into one clean dataset and a dashboard that updates itself. Less time building reports, more time acting on them.</span>
+          <span class="hf-link">See four examples →</span>
+        </a>
         <div class="cta">
-          <a class="btn primary" href="#contact">Start a conversation</a>
+          <a class="btn primary" data-book href="#contact">Book a free discovery call</a>
           <a class="btn ghost" href="#services">Explore our services</a>
         </div>
         </div>
@@ -181,37 +194,184 @@
     </div>
   </div>
 
-  <section id="about">
-    <div class="wrap about">
-      <div>
-        <span class="kicker">About us</span>
-        <h2>A data advisory firm built on trust</h2>
-        <p>DataSense Pasifik Advisory is a PNG owned and led data and decision-intelligence consultancy. We help organisations turn fragmented, underused data into reliable information for better decisions. We work remotely, with the flexibility to serve clients across Papua New Guinea and the Pacific.</p>
-        <p>We believe data and technology should serve people and communities. That means being honest about methods and limits, protecting the information entrusted to us, and contributing to sustainable development and social wellbeing in the region.</p>
-        <ul class="who" aria-label="Who we work with">
-          <li>NGOs &amp; development organisations</li><li>Education &amp; training providers</li><li>State-owned enterprises</li><li>Government agencies</li><li>Private businesses</li><li>Regional programs</li>
-        </ul>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Excel to Insight gallery</span>
+        <h2>See what your spreadsheets could tell you</h2>
+        <p>Four examples of our flagship Excel to Insight package: the raw data, the dashboard we build from it and the insight it gives you. Choose an example, then drag the slider. All names and figures are made up for illustration.</p>
       </div>
-      <div class="callout">
-        <p><strong>Our purpose</strong></p>
-        <p>To use data, analytics and advisory services to contribute positively to sustainable development and social wellbeing in Papua New Guinea and the Pacific.</p>
-        <p><strong>Our way of working</strong></p>
-        <p style="margin:0">Professional, transparent and accountable. We respect local customs, leadership structures and collective wellbeing.</p>
+      <div class="gx-tabs" role="tablist" aria-label="Excel to Insight examples"><button class="gx-tab" role="tab" id="gt-business" aria-controls="gx-business" aria-selected="true">Business performance</button><button class="gx-tab" role="tab" id="gt-project" aria-controls="gx-project" aria-selected="false" tabindex="-1">Project analysis</button><button class="gx-tab" role="tab" id="gt-operations" aria-controls="gx-operations" aria-selected="false" tabindex="-1">Operations analysis</button><button class="gx-tab" role="tab" id="gt-quality" aria-controls="gx-quality" aria-selected="false" tabindex="-1">Data quality</button></div>
+        <div class="gx-panel" id="gx-business" role="tabpanel" aria-labelledby="gt-business">
+          <div class="ba gx-ba" style="--pos:50%">
+            <div class="ba-layer ba-before" aria-hidden="true"><div class="xl-bar"><span class="xl-ref">D7</span><span class="xl-fx">fx</span><span class="xl-formula">=B7-C7  ‘check freight?</span></div><table class="xl"><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr><tr class="hdr"><td>1</td><td>Month</td><td>Revenue</td><td>Expenses</td><td>Profit</td><td>Notes</td></tr></thead><tbody><tr><td>2</td><td>Jan-26</td><td class="num">190,000</td><td class="num">144,000</td><td class="num">46,000</td><td></td></tr><tr class="warn"><td>3</td><td>feb</td><td class="num">K198k</td><td class="num">150,000</td><td class="num">48,000</td><td>text not number</td></tr><tr><td>4</td><td>03/2026</td><td class="num">205,000</td><td class="num">154,000</td><td class="num">51,000</td><td></td></tr><tr class="dup"><td>5</td><td>03/2026</td><td class="num">205,000</td><td class="num">154,000</td><td class="num">51,000</td><td>duplicate?</td></tr><tr><td>6</td><td>April</td><td class="num">210,000</td><td class="num">160,000</td><td class="num">50,000</td><td></td></tr><tr class="err"><td>7</td><td>May</td><td class="num">214,000</td><td class="num"></td><td class="num">REF!</td><td>expenses missing</td></tr><tr><td>8</td><td>Jun 2026</td><td class="num">223,000</td><td class="num">194,000</td><td class="num">29,000</td><td>freight up</td></tr><tr class="warn"><td>9</td><td>TOTAL</td><td class="num">1,445,000</td><td class="num">956,000</td><td class="num">275,000</td><td>incl. duplicate</td></tr></tbody></table><span class="ba-tag">Raw data</span></div>
+            <div class="ba-layer ba-after">
+              <div class="db-head"><span class="db-title">Business performance</span><span class="db-sub">Retail business · January to June 2026 · Kina</span></div>
+              <div class="db-kpis"><div class="kpi"><span class="k-l">Revenue</span><span class="k-v">K1.24m</span></div><div class="kpi"><span class="k-l">Expenses</span><span class="k-v">K0.98m</span></div><div class="kpi"><span class="k-l">Profit margin</span><span class="k-v">21%</span></div></div>
+              <div class="db-charts">
+                <div class="db-card"><span class="c-t">Revenue up every month</span><span class="c-s">Revenue and expenses, K'000</span><svg viewBox="0 0 320 140" role="img" aria-label="Revenue and expenses by month"><line x1="8" x2="312" y1="116" y2="116" stroke="#d5dbe1"/><text class="dl" x="14.0" y="131" text-anchor="middle">Jan</text><text class="dl" x="63.2" y="131" text-anchor="middle">Feb</text><text class="dl" x="112.4" y="131" text-anchor="middle">Mar</text><text class="dl" x="161.6" y="131" text-anchor="middle">Apr</text><text class="dl" x="210.8" y="131" text-anchor="middle">May</text><text class="dl" x="260.0" y="131" text-anchor="middle">Jun</text><polyline points="14.0,56.2 63.2,49.3 112.4,43.4 161.6,39.1 210.8,35.7 260.0,28.0" fill="none" stroke="#0B2346" stroke-width="2" stroke-linejoin="round"/><circle cx="14.0" cy="56.2" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Revenue Jan: 190</title></circle><circle cx="63.2" cy="49.3" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Revenue Feb: 198</title></circle><circle cx="112.4" cy="43.4" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Revenue Mar: 205</title></circle><circle cx="161.6" cy="39.1" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Revenue Apr: 210</title></circle><circle cx="210.8" cy="35.7" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Revenue May: 214</title></circle><circle cx="260.0" cy="28.0" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Revenue Jun: 223</title></circle><text class="dv" x="268.0" y="32.0">Revenue 223</text><polyline points="14.0,95.5 63.2,90.4 112.4,86.9 161.6,81.8 210.8,66.4 260.0,52.8" fill="none" stroke="#1B4D2E" stroke-width="2" stroke-linejoin="round"/><circle cx="14.0" cy="95.5" r="4" fill="#1B4D2E" stroke="#fff" stroke-width="2"><title>Expenses Jan: 144</title></circle><circle cx="63.2" cy="90.4" r="4" fill="#1B4D2E" stroke="#fff" stroke-width="2"><title>Expenses Feb: 150</title></circle><circle cx="112.4" cy="86.9" r="4" fill="#1B4D2E" stroke="#fff" stroke-width="2"><title>Expenses Mar: 154</title></circle><circle cx="161.6" cy="81.8" r="4" fill="#1B4D2E" stroke="#fff" stroke-width="2"><title>Expenses Apr: 160</title></circle><circle cx="210.8" cy="66.4" r="4" fill="#1B4D2E" stroke="#fff" stroke-width="2"><title>Expenses May: 178</title></circle><circle cx="260.0" cy="52.8" r="4" fill="#1B4D2E" stroke="#fff" stroke-width="2"><title>Expenses Jun: 194</title></circle><text class="dv" x="268.0" y="56.8">Expenses 194</text></svg></div>
+                <div class="db-card"><span class="c-t">But margin fell to 13%</span><span class="c-s">Profit margin by month</span><svg viewBox="0 0 320 140" role="img" aria-label="Profit margin by month"><line x1="8" x2="312" y1="116" y2="116" stroke="#d5dbe1"/><path d="M20.2,116.0L20.2,29.8Q20.2,25.8 24.2,25.8L42.5,25.8Q46.5,25.8 46.5,29.8L46.5,116.0Z" fill="#0B2346"><title>Jan: 24%</title></path><text class="dl" x="33.3" y="131" text-anchor="middle">Jan</text><text class="dv" x="33.3" y="19.8" text-anchor="middle">24%</text><path d="M70.8,116.0L70.8,29.8Q70.8,25.8 74.8,25.8L93.2,25.8Q97.2,25.8 97.2,29.8L97.2,116.0Z" fill="#0B2346"><title>Feb: 24%</title></path><text class="dl" x="84.0" y="131" text-anchor="middle">Feb</text><path d="M121.5,116.0L121.5,26.0Q121.5,22.0 125.5,22.0L143.8,22.0Q147.8,22.0 147.8,26.0L147.8,116.0Z" fill="#0B2346"><title>Mar: 25%</title></path><text class="dl" x="134.7" y="131" text-anchor="middle">Mar</text><path d="M172.2,116.0L172.2,29.8Q172.2,25.8 176.2,25.8L194.5,25.8Q198.5,25.8 198.5,29.8L198.5,116.0Z" fill="#0B2346"><title>Apr: 24%</title></path><text class="dl" x="185.3" y="131" text-anchor="middle">Apr</text><path d="M222.8,116.0L222.8,56.1Q222.8,52.1 226.8,52.1L245.2,52.1Q249.2,52.1 249.2,56.1L249.2,116.0Z" fill="#0B2346"><title>May: 17%</title></path><text class="dl" x="236.0" y="131" text-anchor="middle">May</text><path d="M273.5,116.0L273.5,71.1Q273.5,67.1 277.5,67.1L295.8,67.1Q299.8,67.1 299.8,71.1L299.8,116.0Z" fill="#1B4D2E"><title>Jun: 13%</title></path><text class="dl" x="286.7" y="131" text-anchor="middle">Jun</text><text class="dv" x="286.7" y="61.1" text-anchor="middle">13%</text></svg></div>
+              </div>
+              <span class="ba-tag after">Dashboard</span>
+            </div>
+            <div class="ba-handle" aria-hidden="true"><span></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Business performance: compare the raw spreadsheet with the dashboard">
+          </div>
+          <div class="gx-insight">
+            <p class="gx-step"><span>1</span>Raw data</p>
+            <p class="gx-txt">Drag the slider to see the spreadsheet we start from.</p>
+            <p class="gx-step"><span>2</span>Report or dashboard</p>
+            <p class="gx-txt">One clean dataset, and a dashboard that refreshes itself.</p>
+            <p class="gx-step gx-key"><span>3</span>The business insight</p>
+            <p class="gx-txt">Revenue grew every month, but expenses grew faster from May. Margin fell from 24% to 13%, and freight costs explain most of the rise.</p>
+            <p class="gx-dec"><strong>Decision it supports:</strong> Renegotiate freight, review prices on imported lines and watch margin monthly instead of at year end.</p>
+          </div>
+        </div>
+        <div class="gx-panel" id="gx-project" role="tabpanel" aria-labelledby="gt-project" hidden>
+          <div class="ba gx-ba" style="--pos:50%">
+            <div class="ba-layer ba-before" aria-hidden="true"><div class="xl-bar"><span class="xl-ref">C4</span><span class="xl-fx">fx</span><span class="xl-formula">=SUM(C2:C3)/0</span></div><table class="xl"><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr><tr class="hdr"><td>1</td><td>Component</td><td>Budget</td><td>Actual</td><td>Status</td><td>Updated</td></tr></thead><tbody><tr><td>2</td><td>Training</td><td class="num">120,000</td><td class="num">96,000</td><td>on track</td><td>12 Jun</td></tr><tr class="err"><td>3</td><td>Infrastructure</td><td class="num">300,000</td><td class="num">342,000</td><td>??</td><td class="num">DIV/0!</td></tr><tr><td>4</td><td>Monitoring</td><td class="num">60,000</td><td class="num">41,000</td><td>delayed</td><td>3 May</td></tr><tr class="warn"><td>5</td><td>Community outreach</td><td class="num">80,000</td><td class="num">78k</td><td>OK</td><td>june</td></tr><tr><td>6</td><td>Admin</td><td class="num">40,000</td><td class="num">44,000</td><td></td><td></td></tr><tr class="warn"><td>7</td><td>Milestone 4</td><td></td><td></td><td>late?</td><td>ask Peter</td></tr><tr class="dup"><td>8</td><td>Training</td><td class="num">120,000</td><td class="num">96,000</td><td>on track</td><td>12 Jun</td></tr></tbody></table><span class="ba-tag">Raw data</span></div>
+            <div class="ba-layer ba-after">
+              <div class="db-head"><span class="db-title">Project budget and milestones</span><span class="db-sub">Donor-funded project · year 1 · Kina</span></div>
+              <div class="db-kpis"><div class="kpi"><span class="k-l">Budget used</span><span class="k-v">K601k of K600k</span></div><div class="kpi"><span class="k-l">Milestones on time</span><span class="k-v">7 of 10</span></div><div class="kpi"><span class="k-l">Average delay</span><span class="k-v">18 days</span></div></div>
+              <div class="db-charts">
+                <div class="db-card"><span class="c-t">Infrastructure 14% over budget</span><span class="c-s">Budget and actual by component, K'000</span><svg viewBox="0 0 320 140" role="img" aria-label="Budget and actual by component"><line x1="8" x2="312" y1="116" y2="116" stroke="#d5dbe1"/><rect x="8" y="2" width="10" height="10" rx="2" fill="#B9BEC4"/><text class="dl" x="22" y="11">Budget</text><rect x="84" y="2" width="10" height="10" rx="2" fill="#0B2346"/><text class="dl" x="98" y="11">Actual</text><path d="M19.2,116.0L19.2,92.6Q19.2,88.6 23.2,88.6L33.4,88.6Q37.4,88.6 37.4,92.6L37.4,116.0Z" fill="#B9BEC4"><title>Training budget: K120k</title></path><path d="M39.4,116.0L39.4,98.1Q39.4,94.1 43.4,94.1L53.6,94.1Q57.6,94.1 57.6,98.1L57.6,116.0Z" fill="#0B2346"><title>Training actual: K96k</title></path><text class="dl" x="38.4" y="131" text-anchor="middle">Training</text><path d="M80.0,116.0L80.0,51.6Q80.0,47.6 84.0,47.6L94.2,47.6Q98.2,47.6 98.2,51.6L98.2,116.0Z" fill="#B9BEC4"><title>Infra. budget: K300k</title></path><path d="M100.2,116.0L100.2,42.0Q100.2,38.0 104.2,38.0L114.4,38.0Q118.4,38.0 118.4,42.0L118.4,116.0Z" fill="#0B2346"><title>Infra. actual: K342k</title></path><text class="dl" x="99.2" y="131" text-anchor="middle">Infra.</text><text class="dv flag" x="99.2" y="33.0" text-anchor="middle">+14%</text><path d="M140.8,116.0L140.8,106.3Q140.8,102.3 144.8,102.3L155.0,102.3Q159.0,102.3 159.0,106.3L159.0,116.0Z" fill="#B9BEC4"><title>M&E budget: K60k</title></path><path d="M161.0,116.0L161.0,110.6Q161.0,106.6 165.0,106.6L175.2,106.6Q179.2,106.6 179.2,110.6L179.2,116.0Z" fill="#0B2346"><title>M&E actual: K41k</title></path><text class="dl" x="160.0" y="131" text-anchor="middle">M&E</text><text class="dv flag" x="160.0" y="97.3" text-anchor="middle">−32%</text><path d="M201.6,116.0L201.6,101.8Q201.6,97.8 205.6,97.8L215.8,97.8Q219.8,97.8 219.8,101.8L219.8,116.0Z" fill="#B9BEC4"><title>Outreach budget: K80k</title></path><path d="M221.8,116.0L221.8,102.2Q221.8,98.2 225.8,98.2L236.0,98.2Q240.0,98.2 240.0,102.2L240.0,116.0Z" fill="#0B2346"><title>Outreach actual: K78k</title></path><text class="dl" x="220.8" y="131" text-anchor="middle">Outreach</text><path d="M262.4,116.0L262.4,110.9Q262.4,106.9 266.4,106.9L276.6,106.9Q280.6,106.9 280.6,110.9L280.6,116.0Z" fill="#B9BEC4"><title>Admin budget: K40k</title></path><path d="M282.6,116.0L282.6,110.0Q282.6,106.0 286.6,106.0L296.8,106.0Q300.8,106.0 300.8,110.0L300.8,116.0Z" fill="#0B2346"><title>Admin actual: K44k</title></path><text class="dl" x="281.6" y="131" text-anchor="middle">Admin</text></svg></div>
+                <div class="db-card"><span class="c-t">3 milestones need attention</span><span class="c-s">Milestones by status</span><svg viewBox="0 0 320 140" role="img" aria-label="Milestones by status"><text class="dl" x="112" y="30.0" text-anchor="end">On time</text><path d="M118,15.0h166.0q4,0 4,4v14.0q0,4 -4,4h-166.0Z" fill="#1B4D2E"><title>On time: 7</title></path><text class="dv" x="294.0" y="30.0">7</text><text class="dl" x="112" y="74.0" text-anchor="end">Late</text><path d="M118,59.0h44.6q4,0 4,4v14.0q0,4 -4,4h-44.6Z" fill="#0B2346"><title>Late: 2</title></path><text class="dv" x="172.6" y="74.0">2</text><text class="dl" x="112" y="118.0" text-anchor="end">Not started</text><path d="M118,103.0h20.3q4,0 4,4v14.0q0,4 -4,4h-20.3Z" fill="#0B2346"><title>Not started: 1</title></path><text class="dv" x="148.3" y="118.0">1</text></svg></div>
+              </div>
+              <span class="ba-tag after">Dashboard</span>
+            </div>
+            <div class="ba-handle" aria-hidden="true"><span></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Project analysis: compare the raw spreadsheet with the dashboard">
+          </div>
+          <div class="gx-insight">
+            <p class="gx-step"><span>1</span>Raw data</p>
+            <p class="gx-txt">Drag the slider to see the spreadsheet we start from.</p>
+            <p class="gx-step"><span>2</span>Report or dashboard</p>
+            <p class="gx-txt">One clean dataset, and a dashboard that refreshes itself.</p>
+            <p class="gx-step gx-key"><span>3</span>The business insight</p>
+            <p class="gx-txt">Total spend looks on track, which hides two problems: infrastructure is 14% over budget and monitoring is 32% under, with field visits delayed.</p>
+            <p class="gx-dec"><strong>Decision it supports:</strong> Reallocate funds between components and bring monitoring visits forward before the next donor report.</p>
+          </div>
+        </div>
+        <div class="gx-panel" id="gx-operations" role="tabpanel" aria-labelledby="gt-operations" hidden>
+          <div class="ba gx-ba" style="--pos:50%">
+            <div class="ba-layer ba-before" aria-hidden="true"><div class="xl-bar"><span class="xl-ref">B6</span><span class="xl-fx">fx</span><span class="xl-formula">=B2+B3+B4+B5</span></div><table class="xl"><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr><tr class="hdr"><td>1</td><td>Week</td><td>Downtime</td><td>Cause</td><td>Shift</td><td>Units</td></tr></thead><tbody><tr><td>2</td><td>Wk 1</td><td class="num">22</td><td>breakdown</td><td>Day</td><td class="num">398</td></tr><tr class="warn"><td>3</td><td>Wk 1</td><td class="num">6 hrs</td><td>Parts</td><td>night</td><td class="num"></td></tr><tr><td>4</td><td>Wk 2</td><td class="num">18</td><td>waiting parts</td><td>Day</td><td class="num">405</td></tr><tr class="err"><td>5</td><td>Wk 3</td><td class="num">-4</td><td>power</td><td>Day</td><td class="num">411</td></tr><tr class="warn"><td>6</td><td>wk3</td><td class="num">15</td><td>Power cut</td><td>Night</td><td class="num">388</td></tr><tr><td>7</td><td>Wk 4</td><td class="num">12</td><td>maint.</td><td>Day</td><td class="num">420</td></tr><tr class="dup"><td>8</td><td>Wk 4</td><td class="num">12</td><td>maint.</td><td>Day</td><td class="num">420</td></tr><tr><td>9</td><td>Wk 5</td><td class="num">9</td><td>staff</td><td>Night</td><td class="num">415</td></tr></tbody></table><span class="ba-tag">Raw data</span></div>
+            <div class="ba-layer ba-after">
+              <div class="db-head"><span class="db-title">Operations performance</span><span class="db-sub">Processing site · 8 weeks · all shifts</span></div>
+              <div class="db-kpis"><div class="kpi"><span class="k-l">Availability</span><span class="k-v">88%</span></div><div class="kpi"><span class="k-l">Units per shift</span><span class="k-v">412</span></div><div class="kpi"><span class="k-l">Utilisation</span><span class="k-v">74%</span></div></div>
+              <div class="db-charts">
+                <div class="db-card"><span class="c-t">Waiting for parts: 48 of 180 hours</span><span class="c-s">Downtime by cause, hours</span><svg viewBox="0 0 320 140" role="img" aria-label="Downtime by cause"><text class="dl" x="112" y="21.2" text-anchor="end">Breakdowns</text><path d="M118,10.6h166.0q4,0 4,4v5.2q0,4 -4,4h-166.0Z" fill="#0B2346"><title>Breakdowns: 62 h</title></path><text class="dv" x="294.0" y="21.2">62 h</text><text class="dl" x="112" y="47.6" text-anchor="end">Waiting for parts</text><path d="M118,37.0h127.6q4,0 4,4v5.2q0,4 -4,4h-127.6Z" fill="#1B4D2E"><title>Waiting for parts: 48 h</title></path><text class="dv" x="255.6" y="47.6">48 h</text><text class="dl" x="112" y="74.0" text-anchor="end">Power outages</text><path d="M118,63.4h81.0q4,0 4,4v5.2q0,4 -4,4h-81.0Z" fill="#0B2346"><title>Power outages: 31 h</title></path><text class="dv" x="209.0" y="74.0">31 h</text><text class="dl" x="112" y="100.4" text-anchor="end">Maintenance</text><path d="M118,89.8h61.8q4,0 4,4v5.2q0,4 -4,4h-61.8Z" fill="#0B2346"><title>Maintenance: 24 h</title></path><text class="dv" x="189.8" y="100.4">24 h</text><text class="dl" x="112" y="126.8" text-anchor="end">Staff shortage</text><path d="M118,116.2h37.1q4,0 4,4v5.2q0,4 -4,4h-37.1Z" fill="#0B2346"><title>Staff shortage: 15 h</title></path><text class="dv" x="165.1" y="126.8">15 h</text></svg></div>
+                <div class="db-card"><span class="c-t">Availability up to 91%</span><span class="c-s">Equipment availability by week</span><svg viewBox="0 0 320 140" role="img" aria-label="Equipment availability by week"><line x1="8" x2="312" y1="116" y2="116" stroke="#d5dbe1"/><text class="dl" x="14.0" y="131" text-anchor="middle">W1</text><text class="dl" x="49.1" y="131" text-anchor="middle">W2</text><text class="dl" x="84.3" y="131" text-anchor="middle">W3</text><text class="dl" x="119.4" y="131" text-anchor="middle">W4</text><text class="dl" x="154.6" y="131" text-anchor="middle">W5</text><text class="dl" x="189.7" y="131" text-anchor="middle">W6</text><text class="dl" x="224.9" y="131" text-anchor="middle">W7</text><text class="dl" x="260.0" y="131" text-anchor="middle">W8</text><polygon points="14.0,116 14.0,80.8 49.1,74.9 84.3,86.6 119.4,63.1 154.6,57.2 189.7,45.5 224.9,51.4 260.0,39.6 260.0,116" fill="#0B2346" opacity=".1"/><polyline points="14.0,80.8 49.1,74.9 84.3,86.6 119.4,63.1 154.6,57.2 189.7,45.5 224.9,51.4 260.0,39.6" fill="none" stroke="#0B2346" stroke-width="2" stroke-linejoin="round"/><circle cx="14.0" cy="80.8" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Availability W1: 84%</title></circle><circle cx="49.1" cy="74.9" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Availability W2: 85%</title></circle><circle cx="84.3" cy="86.6" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Availability W3: 83%</title></circle><circle cx="119.4" cy="63.1" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Availability W4: 87%</title></circle><circle cx="154.6" cy="57.2" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Availability W5: 88%</title></circle><circle cx="189.7" cy="45.5" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Availability W6: 90%</title></circle><circle cx="224.9" cy="51.4" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Availability W7: 89%</title></circle><circle cx="260.0" cy="39.6" r="4" fill="#0B2346" stroke="#fff" stroke-width="2"><title>Availability W8: 91%</title></circle><text class="dv" x="268.0" y="43.6"> 91%</text></svg></div>
+              </div>
+              <span class="ba-tag after">Dashboard</span>
+            </div>
+            <div class="ba-handle" aria-hidden="true"><span></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Operations analysis: compare the raw spreadsheet with the dashboard">
+          </div>
+          <div class="gx-insight">
+            <p class="gx-step"><span>1</span>Raw data</p>
+            <p class="gx-txt">Drag the slider to see the spreadsheet we start from.</p>
+            <p class="gx-step"><span>2</span>Report or dashboard</p>
+            <p class="gx-txt">One clean dataset, and a dashboard that refreshes itself.</p>
+            <p class="gx-step gx-key"><span>3</span>The business insight</p>
+            <p class="gx-txt">Breakdowns are the biggest cause of downtime, but waiting for parts is the easiest to fix: it accounts for more than a quarter of lost hours.</p>
+            <p class="gx-dec"><strong>Decision it supports:</strong> Keep critical spare parts on site and schedule maintenance around the quieter night shift.</p>
+          </div>
+        </div>
+        <div class="gx-panel" id="gx-quality" role="tabpanel" aria-labelledby="gt-quality" hidden>
+          <div class="ba gx-ba" style="--pos:50%">
+            <div class="ba-layer ba-before" aria-hidden="true"><div class="xl-bar"><span class="xl-ref">E5</span><span class="xl-fx">fx</span><span class="xl-formula">=IF(D5=&quot;&quot;,&quot;missing&quot;,D5)</span></div><table class="xl"><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr><tr class="hdr"><td>1</td><td>Name</td><td>Province</td><td>Phone</td><td>Gender</td><td>Date of birth</td></tr></thead><tbody><tr><td>2</td><td>Mary Kila</td><td>NCD</td><td>7xxx 1234</td><td>F</td><td>14/03/1988</td></tr><tr class="warn"><td>3</td><td>mary kila</td><td>N.C.D</td><td>7xxx 1234</td><td>f</td><td>1988-03-14</td></tr><tr class="err"><td>4</td><td>John Tau</td><td>Morobe</td><td></td><td></td><td>31/02/1990</td></tr><tr class="warn"><td>5</td><td>Grace W.</td><td>E.H.P</td><td>7xxx 9876</td><td>Female</td><td></td></tr><tr><td>6</td><td>Peter Aisi</td><td>Madang</td><td>7xxx 4567</td><td>M</td><td>02/11/1979</td></tr><tr class="warn"><td>7</td><td>Rose Bani</td><td>East Highlands</td><td></td><td></td><td>n/a</td></tr><tr class="dup"><td>8</td><td>Peter Aisi</td><td>Madang</td><td>7xxx 4567</td><td>M</td><td>02/11/1979</td></tr></tbody></table><span class="ba-tag">Raw data</span></div>
+            <div class="ba-layer ba-after">
+              <div class="db-head"><span class="db-title">Register data quality</span><span class="db-sub">Client register · 2,480 records (names made up)</span></div>
+              <div class="db-kpis"><div class="kpi"><span class="k-l">Duplicates removed</span><span class="k-v">212</span></div><div class="kpi"><span class="k-l">Complete records</span><span class="k-v">86%</span></div><div class="kpi"><span class="k-l">Unique records</span><span class="k-v">2,268</span></div></div>
+              <div class="db-charts">
+                <div class="db-card"><span class="c-t">Gender missing for 1 in 4</span><span class="c-s">Completeness by field</span><svg viewBox="0 0 320 140" role="img" aria-label="Completeness by field"><text class="dl" x="112" y="21.2" text-anchor="end">Name</text><path d="M118,10.6h166.0q4,0 4,4v5.2q0,4 -4,4h-166.0Z" fill="#0B2346"><title>Name: 100%</title></path><text class="dv" x="294.0" y="21.2">100%</text><text class="dl" x="112" y="47.6" text-anchor="end">Province</text><path d="M118,37.0h160.9q4,0 4,4v5.2q0,4 -4,4h-160.9Z" fill="#0B2346"><title>Province: 97%</title></path><text class="dv" x="288.9" y="47.6">97%</text><text class="dl" x="112" y="74.0" text-anchor="end">Phone</text><path d="M118,63.4h133.7q4,0 4,4v5.2q0,4 -4,4h-133.7Z" fill="#0B2346"><title>Phone: 81%</title></path><text class="dv" x="261.7" y="74.0">81%</text><text class="dl" x="112" y="100.4" text-anchor="end">Gender</text><path d="M118,89.8h121.8q4,0 4,4v5.2q0,4 -4,4h-121.8Z" fill="#1B4D2E"><title>Gender: 74%</title></path><text class="dv" x="249.8" y="100.4">74%</text><text class="dl" x="112" y="126.8" text-anchor="end">Date of birth</text><path d="M118,116.2h111.6q4,0 4,4v5.2q0,4 -4,4h-111.6Z" fill="#0B2346"><title>Date of birth: 68%</title></path><text class="dv" x="239.6" y="126.8">68%</text></svg></div>
+                <div class="db-card"><span class="c-t">Duplicates and bad dates fixed</span><span class="c-s">Problems found, before and after cleansing</span><svg viewBox="0 0 320 140" role="img" aria-label="Problems before and after cleansing"><line x1="8" x2="312" y1="116" y2="116" stroke="#d5dbe1"/><rect x="8" y="2" width="10" height="10" rx="2" fill="#B9BEC4"/><text class="dl" x="22" y="11">Before</text><rect x="84" y="2" width="10" height="10" rx="2" fill="#0B2346"/><text class="dl" x="98" y="11">After</text><path d="M27.3,116.0L27.3,42.0Q27.3,38.0 31.3,38.0L53.7,38.0Q57.7,38.0 57.7,42.0L57.7,116.0Z" fill="#B9BEC4"><title>Duplicates before: 212</title></path><path d="M59.7,116.0L59.7,116.0Q59.7,116.0 59.7,116.0L90.1,116.0Q90.1,116.0 90.1,116.0L90.1,116.0Z" fill="#0B2346"><title>Duplicates after: 0</title></path><text class="dl" x="58.7" y="131" text-anchor="middle">Duplicates</text><text class="dv flag" x="58.7" y="33.0" text-anchor="middle">212 → 0</text><path d="M128.6,116.0L128.6,84.7Q128.6,80.7 132.6,80.7L155.0,80.7Q159.0,80.7 159.0,84.7L159.0,116.0Z" fill="#B9BEC4"><title>Bad dates before: 96</title></path><path d="M161.0,116.0L161.0,116.0Q161.0,116.0 161.0,116.0L191.4,116.0Q191.4,116.0 191.4,116.0L191.4,116.0Z" fill="#0B2346"><title>Bad dates after: 0</title></path><text class="dl" x="160.0" y="131" text-anchor="middle">Bad dates</text><text class="dv flag" x="160.0" y="75.7" text-anchor="middle">96 → 0</text><path d="M229.9,116.0L229.9,97.6Q229.9,93.6 233.9,93.6L256.3,93.6Q260.3,93.6 260.3,97.6L260.3,116.0Z" fill="#B9BEC4"><title>Province names before: 61</title></path><path d="M262.3,116.0L262.3,111.9Q262.3,107.9 266.3,107.9L288.7,107.9Q292.7,107.9 292.7,111.9L292.7,116.0Z" fill="#0B2346"><title>Province names after: 22</title></path><text class="dl" x="261.3" y="131" text-anchor="middle">Province names</text><text class="dv flag" x="261.3" y="88.6" text-anchor="middle">61 → 22</text></svg></div>
+              </div>
+              <span class="ba-tag after">Dashboard</span>
+            </div>
+            <div class="ba-handle" aria-hidden="true"><span></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Data quality: compare the raw spreadsheet with the dashboard">
+          </div>
+          <div class="gx-insight">
+            <p class="gx-step"><span>1</span>Raw data</p>
+            <p class="gx-txt">Drag the slider to see the spreadsheet we start from.</p>
+            <p class="gx-step"><span>2</span>Report or dashboard</p>
+            <p class="gx-txt">One clean dataset, and a dashboard that refreshes itself.</p>
+            <p class="gx-step gx-key"><span>3</span>The business insight</p>
+            <p class="gx-txt">About 1 in 12 records was a duplicate, and a quarter had no gender recorded, which weakens any gender or inclusion reporting built on this register.</p>
+            <p class="gx-dec"><strong>Decision it supports:</strong> Make key fields required, add a duplicate check at data entry and use one standard list of province names.</p>
+          </div>
+        </div>
+      <div class="gx-cta">
+        <p><strong>Have a report you dread every month?</strong> Send it to us and we will show you what it could look like.</p>
+        <a class="btn primary" data-book href="#">Book a free discovery call</a>
       </div>
     </div>
   </section>
 
-  <section id="services" class="alt">
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="guide">
+        <div class="guide-intro">
+          <span class="kicker">Consultation guide</span>
+          <h2>Not sure what you need?</h2>
+          <p>Answer three quick questions and we will suggest where to start. It takes less than a minute, and nothing is sent until you choose to book.</p>
+        </div>
+        <form class="guide-card" id="guideForm" novalidate>
+          <div class="g-progress" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
+          <fieldset class="g-step" data-step="1">
+            <legend>1 of 3 · What is your biggest data challenge right now?</legend>
+            <label><input type="radio" name="need" value="excel"><span>Reports take too long and live in spreadsheets</span></label>
+            <label><input type="radio" name="need" value="foundations"><span>We are not sure what data we have, or whether we can trust it</span></label>
+            <label><input type="radio" name="need" value="d4d"><span>We need to show results to donors, partners or our board</span></label>
+            <label><input type="radio" name="need" value="embedded"><span>We need ongoing data help but have no data team</span></label>
+            <label><input type="radio" name="need" value="training"><span>Our staff need stronger data skills</span></label>
+            <label><input type="radio" name="need" value="sharing"><span>Our systems or partners cannot share data easily</span></label>
+          </fieldset>
+          <fieldset class="g-step" data-step="2" hidden>
+            <legend>2 of 3 · Where does most of your data live today?</legend>
+            <label><input type="radio" name="where" value="paper"><span>Paper forms and registers</span></label>
+            <label><input type="radio" name="where" value="sheets"><span>Spreadsheets</span></label>
+            <label><input type="radio" name="where" value="system"><span>A database or software system</span></label>
+            <label><input type="radio" name="where" value="mix"><span>A mix of all of these</span></label>
+          </fieldset>
+          <fieldset class="g-step" data-step="3" hidden>
+            <legend>3 of 3 · When would you like to start?</legend>
+            <label><input type="radio" name="when" value="Within a month"><span>Within a month</span></label>
+            <label><input type="radio" name="when" value="In the next three months"><span>In the next three months</span></label>
+            <label><input type="radio" name="when" value="Just exploring for now"><span>Just exploring for now</span></label>
+          </fieldset>
+          <div class="g-result" hidden aria-live="polite">
+            <p class="g-rec-l">We suggest starting with</p>
+            <h3 class="g-rec"></h3>
+            <p class="g-why"></p>
+            <p class="g-note"></p>
+            <div class="g-actions">
+              <a class="btn primary g-book" href="#">Book a free discovery call</a>
+              <a class="g-more" href="#">Read about this service →</a>
+            </div>
+          </div>
+          <div class="g-nav">
+            <button type="button" class="g-back" hidden>← Back</button>
+            <button type="button" class="g-restart" hidden>Start again</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">Services</span>
         <h2>Data services for organisations in PNG and the Pacific</h2>
-        <p>Practical data intelligence for real-world Pacific systems. We start from where your data is today, whether that is paper records, spreadsheets or legacy systems, and build towards information you can trust and use. Select a service to see what it includes.</p>
+        <p>Practical data intelligence for real-world Pacific systems. We start from where your data is today, whether that is paper records, spreadsheets or legacy systems, and build towards information you can trust and use. Select a package or service to see what it includes.</p>
       </div>
       <details class="svc major featured" open>
         <summary>
           <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M12 2.8 20.5 7v10L12 21.2 3.5 17V7z"/><path d="M3.5 7 12 11.2 20.5 7M12 11.2v10"/><path class="acc" d="m7.8 4.9 8.5 4.2"/></svg></span>
-          <span class="svc-head"><span class="num"><span class="badge-start">Start here</span> Flagship packages</span><span class="svc-title">Not sure where to begin? Choose a package</span><span class="svc-desc">Three ready-made ways to start working with us. Each is scoped through a discovery conversation and a written proposal.</span></span>
+          <span class="svc-head"><span class="num"><span class="badge-start">Start here</span></span><span class="svc-title">Our flagship packages</span><span class="svc-desc">Three ready-made ways to start working with us. Each is scoped through a discovery conversation and a written proposal.</span></span>
           <span class="chev" aria-hidden="true"></span>
         </summary>
         <div class="major-body">
@@ -340,44 +500,8 @@
     </div>
   </section>
 
-  <section id="insight">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Excel to Insight</span>
-        <h2>From messy spreadsheets to clear decisions</h2>
-        <p>Drag the slider to compare a typical spreadsheet report with the dashboard we build from the same data. Illustrative example using made-up figures.</p>
-      </div>
-      <div class="ba" style="--pos:50%">
-        <div class="ba-layer ba-before" aria-hidden="true">
-          <div class="xl-bar"><span class="xl-ref">E5</span><span class="xl-fx">fx</span><span class="xl-formula">=SUM(E2:E9)+E11*1.1</span></div>
-          <table class="xl"><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr><tr class="hdr"><td>1</td><td>date</td><td>Region</td><td>prog</td><td>Amount</td><td>notes!!</td></tr></thead><tbody><tr class=""><td>2</td><td>03/01/26</td><td>NCD</td><td>Health</td><td class="num">12,400</td><td></td></tr><tr class="dup"><td>3</td><td>Jan 5</td><td>ncd</td><td>Health</td><td class="num">12,400</td><td></td></tr><tr class="warn"><td>4</td><td>2026-01-09</td><td>Morobe</td><td>Educ.</td><td class="num">8,950</td><td>TBC</td></tr><tr class="err"><td>5</td><td>12-01-2026</td><td>Port Moresby</td><td>Health</td><td class="num">#REF!</td><td>check</td></tr><tr class=""><td>6</td><td>15/1</td><td>EHP</td><td>WASH</td><td class="num">6,300</td><td></td></tr><tr class="warn"><td>7</td><td>17 Jan</td><td>Eastern Highlands</td><td>WASH</td><td class="num">6.3k</td><td>?</td></tr><tr class="err"><td>8</td><td>19/01/26</td><td>WHP</td><td>Educ.</td><td class="num"></td><td>missing</td></tr><tr class=""><td>9</td><td>Jan 21</td><td>Morobe </td><td>Health</td><td class="num">9,120</td><td></td></tr><tr class=""><td>10</td><td>22/1/2026</td><td>ENB</td><td>Agric.</td><td class="num">4,005</td><td></td></tr><tr class="dup"><td>11</td><td>24-Jan</td><td>E.N.B.</td><td>Agric</td><td class="num">4005</td><td>dup?</td></tr><tr class=""><td>12</td><td>26/01/26</td><td>NCD</td><td>Educ.</td><td class="num">15,780</td><td></td></tr></tbody></table>
-          <span class="ba-tag">Before</span>
-        </div>
-        <div class="ba-layer ba-after" aria-hidden="true">
-          <div class="db-head"><span class="db-title">Program spend dashboard</span><span class="db-sub">January to June 2026 · Kina</span></div>
-          <div class="db-kpis">
-            <div class="kpi"><span class="k-l">Total spend</span><span class="k-v">K413,000</span></div>
-            <div class="kpi"><span class="k-l">Regions reporting</span><span class="k-v">5 of 5</span></div>
-            <div class="kpi"><span class="k-l">Data quality</span><span class="k-v">100% complete</span></div>
-          </div>
-          <div class="db-charts">
-            <div class="db-card"><span class="c-t">NCD leads spend at K148,000</span><span class="c-s">Spend by region, K'000</span><svg viewBox="0 0 400 156" class="db-bars" preserveAspectRatio="xMinYMid meet"><text x="0" y="21" class="dl">NCD</text><rect x="118" y="10" width="212.8" height="16" rx="4"/><text x="336.8" y="22" class="dv">148</text><text x="0" y="51" class="dl">Morobe</text><rect x="118" y="40" width="138.0" height="16" rx="4"/><text x="262.0" y="52" class="dv">96</text><text x="0" y="81" class="dl">Eastern Highlands</text><rect x="118" y="70" width="102.1" height="16" rx="4"/><text x="226.1" y="82" class="dv">71</text><text x="0" y="111" class="dl">Western Highlands</text><rect x="118" y="100" width="83.4" height="16" rx="4"/><text x="207.4" y="112" class="dv">58</text><text x="0" y="141" class="dl">East New Britain</text><rect x="118" y="130" width="57.5" height="16" rx="4"/><text x="181.5" y="142" class="dv">40</text></svg></div>
-            <div class="db-card"><span class="c-t">Monthly spend up 33% since January</span><span class="c-s">Spend per month, K'000</span><svg viewBox="-6 0 300 146" class="db-line"><line x1="0" y1="124" x2="290" y2="124" class="ax"/><path d="M14.0 93.3 L66.0 73.3 L118.0 50.0 L170.0 56.7 L222.0 40.0 L274.0 30.0 L274.0 124 L14.0 124 Z" class="ar"/><path d="M14.0 93.3 L66.0 73.3 L118.0 50.0 L170.0 56.7 L222.0 40.0 L274.0 30.0" class="ln"/><circle cx="14.0" cy="93.3" r="4"/><circle cx="66.0" cy="73.3" r="4"/><circle cx="118.0" cy="50.0" r="4"/><circle cx="170.0" cy="56.7" r="4"/><circle cx="222.0" cy="40.0" r="4"/><circle cx="274.0" cy="30.0" r="4"/><text x="14" y="140" class="dl" text-anchor="middle">Jan</text><text x="66" y="140" class="dl" text-anchor="middle">Feb</text><text x="118" y="140" class="dl" text-anchor="middle">Mar</text><text x="170" y="140" class="dl" text-anchor="middle">Apr</text><text x="222" y="140" class="dl" text-anchor="middle">May</text><text x="274" y="140" class="dl" text-anchor="middle">Jun</text><text x="274.0" y="20.0" class="dv" text-anchor="middle">77</text><text x="14.0" y="83.3" class="dv" text-anchor="middle">58</text></svg></div>
-          </div>
-          <span class="ba-tag after">After</span>
-        </div>
-        <div class="ba-handle" aria-hidden="true"><span></span></div>
-        <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Compare the spreadsheet (before) with the dashboard (after)">
-      </div>
-      <div class="ba-notes">
-        <p><b>Before:</b> mixed date formats, duplicate rows, broken formulas, missing values and five spellings of the same region.</p>
-        <p><b>After:</b> one clean dataset, consistent regions and a dashboard that updates itself each month.</p>
-      </div>
-      <p><a class="btn primary" href="services/data-foundations/">How Excel to Insight works</a></p>
-    </div>
-  </section>
 
-  <section id="approach">
+  <section id="approach" class="alt">
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">How we work</span>
@@ -396,6 +520,30 @@
         <div class="jcard down" style="--c:4;--i:3"><h3><span class="sr">Step 4: </span>Agree</h3><p>Contracts, confidentiality and data-sharing arrangements are agreed, then work begins with a joint kickoff.</p></div>
         <div class="jnode last" style="--c:5;--i:4" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path class="tick" d="m5 12.5 4.5 4.5L19 7.5"/></svg><span class="jnum">5</span></div>
         <div class="jcard up" style="--c:5;--i:4"><h3><span class="sr">Step 5: </span>Delivery</h3><p>Regular progress reporting, open communication, and a final review of what worked.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <span class="kicker">About us</span>
+        <h2>A data advisory firm built on trust</h2>
+        <p>DataSense Pasifik Advisory is a PNG owned and led data and decision-intelligence consultancy. We help organisations turn fragmented, underused data into reliable information for better decisions. We work remotely, with the flexibility to serve clients across Papua New Guinea and the Pacific.</p>
+        <p>We believe data and technology should serve people and communities. That means being honest about methods and limits, protecting the information entrusted to us, and contributing to sustainable development and social wellbeing in the region.</p>
+        <ul class="who" aria-label="Who we work with">
+          <li>NGOs &amp; development organisations</li><li>Education &amp; training providers</li><li>State-owned enterprises</li><li>Government agencies</li><li>Private businesses</li><li>Regional programs</li>
+        </ul>
+      </div>
+      <div class="callout">
+        <p><strong>Our purpose</strong></p>
+        <p>To use data, analytics and advisory services to contribute positively to sustainable development and social wellbeing in Papua New Guinea and the Pacific.</p>
+        <p><strong>Our way of working</strong></p>
+        <p style="margin:0">Professional, transparent and accountable. We respect local customs, leadership structures and collective wellbeing.</p>
+        <div class="ipa-badge" role="note" aria-label="Business registration">
+          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z" fill="#1B4D2E"/><path d="m8 12 3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><strong>Registered with IPA</strong><span>Business name registered with the Investment Promotion Authority, PNG. Registration no. <span class="nw">6-149354093</span></span></div>
+        </div>
       </div>
     </div>
   </section>
@@ -543,6 +691,7 @@
       </div>
       <div class="contact-box">
         <div class="band">Get in touch</div>
+        <div class="book-box"><a class="btn primary" data-book href="#">Book a free 30-minute discovery call</a><span>We reply within two working days.</span></div>
         <dl>
           <dt>Email</dt>
           <dd><a href="mailto:info@datasensepasifik.com">info@datasensepasifik.com</a></dd>
@@ -555,6 +704,7 @@
     </div>
   </section>
 </main>
+<div class="mbar" aria-label="Quick contact"><a class="mbar-book" data-book href="#contact">Book a free call</a><a class="mbar-call" href="tel:+67674645364" aria-label="Call +675 7464 5364"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg></a></div>
 
 <footer>
   <div class="wrap">
@@ -564,10 +714,10 @@
         <div class="tag">Empowering Pacific futures through data.</div>
       </div>
       <div class="links">
-        <a href="#about">About</a> · <a href="#services">Services</a> · <a href="#approach">How we work</a> · <a href="#commitments">Our commitments</a> · <a href="#contact">Contact</a>
+        <a href="#insight">Excel to Insight</a> · <a href="#services">Services</a> · <a href="#approach">How we work</a> · <a href="#about">About</a> · <a href="#commitments">Our commitments</a> · <a href="#contact">Contact</a>
       </div>
     </div>
-    <div class="legal">© <span id="yr">2026</span> DATASENSE PASIFIK ADVISORY. All rights reserved.</div>
+    <div class="legal"><span class="reg">Registered with the Investment Promotion Authority (IPA), Papua New Guinea · Business name registration no. <span class="nw">6-149354093</span></span><br>© <span id="yr">2026</span> DATASENSE PASIFIK ADVISORY. All rights reserved.</div>
   </div>
 </footer>
 
@@ -592,6 +742,49 @@
     document.querySelectorAll('.vcard').forEach(function(c){
       c.addEventListener('click',function(){var f=c.classList.toggle('flipped');c.setAttribute('aria-pressed',f);});
     });
+    /* booking links */
+    var BOOK='mailto:info@datasensepasifik.com?subject='+encodeURIComponent('Discovery call request')+'&body='+encodeURIComponent('Hello DataSense team,\n\nI would like to book a free 30-minute discovery call.\n\nName:\nOrganisation:\nWhat we would like help with:\nPreferred days and times:\n');
+    document.querySelectorAll('[data-book]').forEach(function(a){a.href=BOOK;});
+    /* featured packages start closed on phones */
+    if(window.matchMedia('(max-width:760px)').matches){var fp=document.querySelector('details.svc.major.featured');if(fp)fp.open=false;}
+    /* gallery tabs */
+    var tabs=[].slice.call(document.querySelectorAll('.gx-tab'));
+    function pick(t,focus){tabs.forEach(function(o){var on=o===t;o.setAttribute('aria-selected',on);o.tabIndex=on?0:-1;document.getElementById(o.getAttribute('aria-controls')).hidden=!on;});if(focus)t.focus();t.scrollIntoView({block:'nearest',inline:'nearest'});}
+    tabs.forEach(function(t,i){t.addEventListener('click',function(){pick(t);});t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();pick(tabs[(i+d+tabs.length)%tabs.length],true);}});});
+    /* mobile bar shows after the hero */
+    var mb=document.querySelector('.mbar'),hero=document.querySelector('.hero'),ct=document.getElementById('contact');
+    if(mb&&'IntersectionObserver' in window){var past=false,atC=false;function upd(){mb.classList.toggle('show',past&&!atC);}
+      new IntersectionObserver(function(es){past=!es[0].isIntersecting&&es[0].boundingClientRect.top<0;upd();}).observe(hero);
+      new IntersectionObserver(function(es){atC=es[0].isIntersecting;upd();}).observe(ct);}
+    /* consultation guide */
+    var gf=document.getElementById('guideForm');
+    if(gf){
+      var REC={
+        excel:['Excel to Insight','services/business-intelligence/','Our flagship package for moving from manual spreadsheet reports to one clean dataset and a dashboard that refreshes itself.'],
+        foundations:['Data Foundations Assessment','services/data-foundations/','A clear picture of the data you hold, how reliable it is and a practical, prioritised plan to improve it.'],
+        d4d:['Data for development, equity and social impact','services/data-for-development/','Monitoring, evaluation and gender data support so you can show results with confidence.'],
+        embedded:['Embedded Data Advisory','services/embedded-data-advisory/','A monthly arrangement that gives you a part-time senior data team without a full-time hire.'],
+        training:['Capacity building and data literacy','services/data-literacy-training/','Practical training in data skills and Power BI, built around your own data and systems.'],
+        sharing:['Interoperability and data sharing','services/data-sharing-interoperability/','Advice on standards, agreements and systems so data can move safely between teams and partners.']};
+      var NOTE={paper:'Working from paper is common, and we often start by designing simple digital forms so your data is captured once and correctly.',
+        sheets:'Spreadsheets are a great starting point. We usually begin by cleaning and structuring what you already have.',
+        system:'Having a system in place helps. We will look at how well it is being used and what it can report.',
+        mix:'A mix of paper, spreadsheets and systems is normal. A short review will show which source to trust for each figure.'};
+      var steps=[].slice.call(gf.querySelectorAll('.g-step')),res=gf.querySelector('.g-result'),back=gf.querySelector('.g-back'),again=gf.querySelector('.g-restart'),dots=gf.querySelectorAll('.g-progress span'),cur=0;
+      function show(n){cur=n;steps.forEach(function(f,i){f.hidden=i!==n;});res.hidden=n<3;back.hidden=n===0;again.hidden=n<3;dots.forEach(function(d,i){d.classList.toggle('on',i<=Math.min(n,2));});}
+      function val(n){var c=gf.querySelector('input[name='+n+']:checked');return c?c.value:'';}
+      gf.addEventListener('change',function(e){
+        if(cur<2){show(cur+1);var f=steps[cur].querySelector('input');if(f)f.focus();return;}
+        var r=REC[val('need')],lbl=function(n){var c=gf.querySelector('input[name='+n+']:checked');return c?c.parentNode.textContent.trim():'';};
+        gf.querySelector('.g-rec').textContent=r[0];gf.querySelector('.g-why').textContent=r[2];gf.querySelector('.g-note').textContent=NOTE[val('where')];
+        gf.querySelector('.g-more').href=r[1];
+        gf.querySelector('.g-book').href='mailto:info@datasensepasifik.com?subject='+encodeURIComponent('Discovery call: '+r[0])+'&body='+encodeURIComponent('Hello DataSense team,\n\nI used the consultation guide on your website and would like to book a free 30-minute discovery call.\n\nOur main challenge: '+lbl('need')+'\nWhere our data lives: '+lbl('where')+'\nWhen we would like to start: '+lbl('when')+'\nSuggested starting point: '+r[0]+'\n\nName:\nOrganisation:\nPreferred days and times:\n');
+        show(3);gf.querySelector('.g-rec').focus();
+      });
+      gf.querySelector('.g-rec').tabIndex=-1;
+      back.addEventListener('click',function(){show(Math.max(0,cur-1));});
+      again.addEventListener('click',function(){gf.reset();show(0);});
+    }
     document.querySelectorAll('.ba').forEach(function(ba){
       var r=ba.querySelector('.ba-range');
       function set(){ba.style.setProperty('--pos',r.value+'%');}
