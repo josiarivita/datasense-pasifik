@@ -580,3 +580,6 @@ nav a{white-space:nowrap}
 .gx-ba .ba-tag{top:auto;bottom:12px}
 @media (max-width:860px){.gx-ba{height:580px}.gx-ba .db-head{margin-top:0}}
 @media (max-width:520px){.gx-tabs{display:grid;grid-template-columns:1fr 1fr;overflow:visible}.gx-tab{padding:9px 8px;text-align:center}}
+
+footer .legal .reg + br + .reg{margin-top:0}
+.ipa-badge span + span{margin-top:2px}
